@@ -1,0 +1,212 @@
+/* GLOBAL */
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:#f1f5f9;
+margin:0;
+}
+
+/* FLEX LAYOUT */
+
+.main-container{
+display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:230px;
+min-height:100vh;
+background:#0f172a;
+padding-top:20px;
+}
+
+.sidebar .logo{
+color:white;
+text-align:center;
+margin-bottom:30px;
+}
+
+.sidebar a{
+display:block;
+color:#cbd5f1;
+padding:14px 20px;
+text-decoration:none;
+transition:0.3s;
+border-left:4px solid transparent;
+}
+
+.sidebar a:hover{
+background:#1e293b;
+border-left:4px solid #3b82f6;
+padding-left:25px;
+color:white;
+}
+
+/* CONTENT AREA */
+
+.content{
+flex:1;
+padding:30px;
+position:relative;
+background-image: -moz-linear-gradient(url);
+}
+
+/* PAGE CONTAINER */
+
+.page-box{
+background:white;
+border:1px solid #e5e7eb;
+border-radius:10px;
+padding:25px;
+box-shadow:0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard-grid{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.stat-card{
+flex:1;
+min-width:220px;
+color:white;
+border-radius:10px;
+padding:20px;
+transition:0.3s;
+}
+
+.stat-card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 15px rgba(0,0,0,0.2);
+}
+
+.card-houses{
+background:linear-gradient(45deg,#3b82f6,#2563eb);
+}
+
+.card-tenants{
+background:linear-gradient(45deg,#22c55e,#16a34a);
+}
+
+.card-payments{
+background:linear-gradient(45deg,#f97316,#ea580c);
+}
+
+/* TABLES */
+
+.table-box{
+background:white;
+border:1px solid #e5e7eb;
+border-radius:10px;
+padding:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th{
+background:#f3f4f6;
+padding:12px;
+text-align:left;
+}
+
+table td{
+padding:12px;
+border-top:1px solid #e5e7eb;
+}
+
+table tr:hover{
+background:#f9fafb;
+}
+/* MENU BUTTON */
+
+.menu-btn{
+background:none;
+border:none;
+color:white;
+font-size:22px;
+cursor:pointer;
+
+}
+
+/* DESCRIPTION */
+
+.system-description{
+color:#555;
+margin-bottom:25px;
+max-width:700px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+width:220px;
+background:#0f172a;
+min-height:100vh;
+padding-top:20px;
+}
+
+.sidebar a{
+display:block;
+color:#cbd5f1;
+padding:14px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.sidebar a:hover{
+background:#1e293b;
+padding-left:20px;
+color:white;
+}
+/* Full page background */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    background: url('') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card styling */
+.login-card {
+    background-color: rgba(255, 255, 255, 0.95); /* semi-transparent white */
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    padding: 30px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect on card */
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* Button hover */
+.btn-hover {
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-hover:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+.nav-menu{
+display:flex;
+gap:20px;   
+position: absolute;
+}
